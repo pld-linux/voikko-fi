@@ -6,7 +6,7 @@ Version:	2.6
 Release:	1
 License:	GPL v2+
 Group:		Libraries
-#Source0Download: https://github.com/voikko/corevoikko/releases
+#Source0Download: https://github.com/voikko/corevoikko/tags
 Source0:	https://github.com/voikko/corevoikko/archive/rel-voikko-fi-%{version}/%{name}-%{version}.tar.gz
 # Source0-md5:	c705a7665d03734abdc95116c4b8782a
 URL:		https://voikko.puimula.org/
